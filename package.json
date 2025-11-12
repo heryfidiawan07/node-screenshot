@@ -1,0 +1,24 @@
+{
+  "name": "screenshoot",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "fs": "^0.0.1-security",
+    "fs-extra": "^11.3.2",
+    "html-docx-js": "^0.3.1",
+    "p-limit": "^7.2.0",
+    "path": "^0.12.7",
+    "pdf-lib": "^1.17.1",
+    "pdfkit": "^0.17.2",
+    "pptxgenjs": "^4.0.1",
+    "puppeteer": "^24.29.1"
+  }
+}
